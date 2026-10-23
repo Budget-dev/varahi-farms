@@ -4,11 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "next dev -p 5173 -H 0.0.0.0",
+    "dev": "node init && next dev -p 5173 -H 0.0.0.0",
     "genkit:dev": "genkit start -- tsx src/ai/dev.ts",
     "genkit:watch": "genkit start -- tsx --watch src/ai/dev.ts",
-    "build": "cross-env NODE_ENV=production next build",
-    "start": "node server.ts",
+    "build": "node init && cross-env NODE_ENV=production next build",
+    "start": "node init && node server.ts",
     "lint": "next lint",
     "typecheck": "tsc --noEmit"
   },
